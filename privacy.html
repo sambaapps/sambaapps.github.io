@@ -7,28 +7,29 @@
 <meta name="description" content="Privacy policy for the Majlis games app by Samba Apps — سياسة الخصوصية لتطبيق مجلس">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Cinzel:wght@500;600&family=El+Messiri:wght@600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@400;600;800&family=Cairo:wght@400;600;700&display=swap">
 <style>
-  /* Layout: one reading column; Arabic first (RTL), English below (LTR); the app's black-and-gold look. */
+  /* Layout: one reading column; Arabic first (RTL), English below (LTR); the app's night-blue look with soft gold. */
   :root {
-    --bg: #0d0b08;
-    --panel: #16120c;
-    --ink: #f3ecdc;
-    --dim: #a89a7e;
-    --gold: #d9b556;
-    --gold-hi: #f2dc9b;
-    --rule: rgba(217, 181, 86, 0.28);
-    --display-ar: "El Messiri", "Cairo", "Segoe UI", Tahoma, sans-serif;
-    --body-ar: "Cairo", "Segoe UI", Tahoma, sans-serif;
-    --display-en: "Cinzel", Georgia, "Times New Roman", serif;
-    --body-en: "Cairo", "Segoe UI", system-ui, sans-serif;
+    --bg: #151C2E;
+    --bg-top: #2A3550;
+    --panel: #222B44;
+    --ink: #EEF1F7;
+    --dim: #B8C0D6;
+    --gold: #E7C46E;
+    --gold-hi: #F6E2A8;
+    --rule: rgba(231, 196, 110, 0.28);
+    --display-ar: "Baloo Bhaijaan 2", "Cairo", "Segoe UI", Tahoma, sans-serif;
+    --body-ar: "Baloo Bhaijaan 2", "Cairo", "Segoe UI", Tahoma, sans-serif;
+    --display-en: "Baloo Bhaijaan 2", "Segoe UI", system-ui, sans-serif;
+    --body-en: "Baloo Bhaijaan 2", "Segoe UI", system-ui, sans-serif;
     color-scheme: dark;
   }
   * { box-sizing: border-box; }
   html { margin: 0; }
   body {
     margin: 0;
-    background: var(--bg);
+    background: radial-gradient(120% 60% at 70% 0%, var(--bg-top) 0%, var(--bg) 70%) fixed, var(--bg);
     color: var(--ink);
     font-family: var(--body-ar);
     font-size: 16px;
@@ -39,7 +40,7 @@
   }
   .wrap { max-width: 720px; margin: 0 auto; display: grid; gap: 40px; }
   header.top { text-align: center; display: grid; gap: 10px; justify-items: center; }
-  .crest { width: 64px; height: 64px; }
+  .crest { width: 72px; height: 72px; border-radius: 18px; box-shadow: 0 5px 0 rgba(0,0,0,.3); }
   .brand { font-family: var(--display-en); letter-spacing: 0.4em; color: var(--gold); font-size: 15px; margin-inline-start: 0.4em; }
   h1 { font-family: var(--display-ar); font-size: clamp(28px, 6vw, 38px); margin: 0; color: var(--gold-hi); line-height: 1.3; text-wrap: balance; }
   .meta { color: var(--dim); font-size: 14px; }
@@ -81,18 +82,10 @@
 <body>
 <div class="wrap">
   <header class="top">
-    <svg class="crest" viewBox="0 0 100 100" aria-hidden="true">
-      <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-        <stop offset="0" stop-color="#8A6A2B"/><stop offset=".42" stop-color="#F7E7A8"/><stop offset=".7" stop-color="#B8893A"/><stop offset="1" stop-color="#EBCB79"/>
-      </linearGradient></defs>
-      <path d="M50 6 94 50 50 94 6 50Z" fill="#14100a" stroke="url(#g)" stroke-width="3.4"/>
-      <path d="M50 13 87 50 50 87 13 50Z" fill="none" stroke="url(#g)" stroke-width="1"/>
-      <circle cx="50" cy="50" r="17" fill="none" stroke="#d9b556" stroke-opacity=".5" stroke-width="1"/>
-      <path d="M50 37l3.7 9.1 9.3-3.5-3.5 9.3L68.6 56l-9.1 3.7 3.5 9.3-9.3-3.5L50 74.6l-3.7-9.1-9.3 3.5 3.5-9.3L31.4 56l9.1-3.7-3.5-9.3 9.3 3.5z" transform="translate(0 -6)" fill="none" stroke="#d9b556" stroke-opacity=".55" stroke-width="1"/>
-    </svg>
+    <img class="crest" alt="" src="data:image/jpeg;base64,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">
     <div class="brand">MAJLIS</div>
     <h1>سياسة الخصوصية لتطبيق «مجلس»</h1>
-    <div class="meta">Samba Apps · آخر تحديث: 30 أكتوبر 2026 · Last updated: 30 October 2026</div>
+    <div class="meta">Samba Apps<br>آخر تحديث: 5 ديسمبر 2026<br><span dir="ltr">Last updated: 5 December 2026</span></div>
     <nav class="langs" aria-label="Language">
       <a href="#ar">العربية</a>
       <a href="#en">English</a>
@@ -104,7 +97,7 @@
 
     <article>
       <h3>من نحن</h3>
-      <p>«مجلس» (Majlis) تطبيق ألعاب يضم مسابقات وألعاب شدّة وألعاباً جماعية وألعاب كرة قدم وألغازاً. يطوّره ويملكه <strong>Samba Apps</strong>. تشرح هذه السياسة ما المعلومات التي تُجمع عند استخدامك التطبيق، ولماذا، وما خياراتك.</p>
+      <p>«مجلس» (Majlis) تطبيق ألعاب يضم مسابقات وألعاب شدّة وألعاباً جماعية وألعاب كرة قدم وألغازاً. يطوّره ويملكه <strong>Samba Apps</strong> (وسام البلخي)، السويد، وهو المسؤول عن معالجة البيانات. تشرح هذه السياسة ما المعلومات التي تُجمع عند استخدامك التطبيق، ولماذا، وما خياراتك.</p>
     </article>
 
     <article>
@@ -120,7 +113,7 @@
 
     <article>
       <h3>البيانات المحفوظة على جهازك</h3>
-      <p>يحفظ التطبيق على جهازك فقط: اللغة والمظهر وسرعة اللعب، ونتائجك وأرقامك القياسية، والألغاز التي حللتها، والأسماء التي تكتبها للاعبين في اللعب الجماعي على الهاتف نفسه. لا تغادر هذه البيانات جهازك، وتُحذف عند حذف التطبيق.</p>
+      <p>يحفظ التطبيق على جهازك فقط: اللغة وسرعة اللعب وشكل ورق الشدة، والاسم الذي تكتبه لنفسك في الشاشة الرئيسية، وقائمة الألعاب التي لعبتها مؤخراً، ونتائجك وأرقامك القياسية، والألغاز التي حللتها، والأسماء التي تكتبها للاعبين في اللعب الجماعي على الهاتف نفسه. لا تغادر هذه البيانات جهازك، وتُحذف عند حذف التطبيق.</p>
     </article>
 
     <article>
@@ -162,7 +155,7 @@
     <article>
       <h3>تواصل معنا</h3>
       <div class="contact">
-        <span>Samba Apps — البريد:</span>
+        <span>Samba Apps (وسام البلخي)، السويد — البريد:</span>
         <span class="email" id="email-ar">sambasapps@gmail.com</span>
         <button class="copy" type="button" data-copy="email-ar">نسخ</button>
       </div>
@@ -174,7 +167,7 @@
 
     <article>
       <h3>Who we are</h3>
-      <p>Majlis (مجلس) is a games app with quizzes, card games, group board games, football games and puzzles. It is developed and owned by <strong>Samba Apps</strong>. This policy explains what information is collected when you use the app, why, and the choices you have.</p>
+      <p>Majlis (مجلس) is a games app with quizzes, card games, group board games, football games and puzzles. It is developed and owned by <strong>Samba Apps</strong> (Wesam Albalkhey), Sweden, which is the data controller. This policy explains what information is collected when you use the app, why, and the choices you have.</p>
     </article>
 
     <article>
@@ -190,7 +183,7 @@
 
     <article>
       <h3>Data stored on your device</h3>
-      <p>The app stores, on your device only: language, theme and game speed; your scores and records; the puzzles you have solved; and the player names you type for pass-and-play games. This data never leaves your device and is deleted when you uninstall the app.</p>
+      <p>The app stores, on your device only: language, game speed and card-deck style; the name you enter for yourself on the home screen; the list of games you played recently; your scores and records; the puzzles you have solved; and the player names you type for pass-and-play games. This data never leaves your device and is deleted when you uninstall the app.</p>
     </article>
 
     <article>
@@ -232,7 +225,7 @@
     <article>
       <h3>Contact</h3>
       <div class="contact">
-        <span>Samba Apps — email:</span>
+        <span>Samba Apps (Wesam Albalkhey), Sweden — email:</span>
         <span class="email" id="email-en">sambasapps@gmail.com</span>
         <button class="copy" type="button" data-copy="email-en">Copy</button>
       </div>
